@@ -1,4 +1,4 @@
-FROM node:24.15.0
+FROM node:24.24.0
 
 RUN mkdir /app
 WORKDIR /app
